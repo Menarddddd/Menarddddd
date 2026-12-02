@@ -36,7 +36,7 @@ Live demo: [corehub](https://corehub-amber-acorn-510.fly.dev/docs) — demo acco
 - **Data** — PostgreSQL, Redis, SQLite
 - **Infrastructure** — Docker, Docker Compose, Linux (Ubuntu), Git
 - **Security** — JWT, HMAC request signing, RBAC, isolation, input validation
-- 
+
 ## Contact
 
 [LinkedIn](https://linkedin.com/in/menard-francisco-b21486353) · menardfrancisco.infosec@gmail.com
