@@ -11,7 +11,7 @@ Webhook delivery service. Clients post events; the service fans out to subscribe
 
 Covers the parts that don't demo well: at-least-once delivery, recovery of jobs orphaned by a broker outage, and validation of user-supplied endpoint URLs.
 
-`FastAPI` `PostgreSQL` `Redis` `Celery` `Docker`
+`FastAPI` `PostgreSQL` `Redis` `Celery` `Docker` `Alembic`
 
 ### [TicketHub API](https://github.com/Menarddddd/tickethub-api)
 Event ticketing API built around a time-limited reservation lifecycle. Tickets move through reserved, purchased, checked-in, cancelled, and expired states, with inventory returned to the event on cancellation.
@@ -25,7 +25,7 @@ Internal company portal: users, departments, tasks, messaging, notifications, an
 
 Dual-token JWT with refresh rotation and revocation, Redis caching invalidated on write, cursor-paginated chat, and a dashboard endpoint that aggregates four queries concurrently.
 
-`FastAPI` `PostgreSQL` `Redis` `JWT` `Docker`
+`FastAPI` `PostgreSQL` `Redis` `JWT` `Docker` `Pytest` `Alembic`
 
 Live demo: [corehub](https://corehub-amber-acorn-510.fly.dev/docs) — demo accounts in the repo README.
 
