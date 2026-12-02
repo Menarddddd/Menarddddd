@@ -6,7 +6,7 @@ FastAPI, SQLAlchemy, PostgreSQL, Redis, Celery, Docker.
 
 ## Projects
 
-### [knock-knock](https://github.com/Menarddddd/knock-knock)
+### [knock-knock](https://github.com/Menarddddd/knockknock)
 Webhook delivery service. Clients post events; the service fans out to subscribed endpoints, signs each request with HMAC-SHA256, and retries failures with exponential backoff.
 
 Covers the parts that don't demo well: at-least-once delivery, recovery of jobs orphaned by a broker outage, and validation of user-supplied endpoint URLs.
@@ -39,6 +39,6 @@ Live demo: [corehub](https://corehub-amber-acorn-510.fly.dev/docs) — demo acco
 
 ## Contact
 
-[GitHub](https://github.com/Menarddddd) · [LinkedIn](https://linkedin.com/in/menard-francisco-b21486353)
+[LinkedIn](https://linkedin.com/in/menard-francisco-b21486353) · menardfrancisco.infosec@gmail.com
 
 Open to Python backend and platform roles.
