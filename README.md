@@ -91,7 +91,7 @@ Solved hands-on incident response scenarios including:
 ✅ Strong grasp of email authentication and threat indicators  
 ✅ Experience with Linux/Windows environments and containerization  
 ✅ Technical background in building secure systems  
-✅ 10+ months of customer-facing technical support (ticketing, documentation, escalation)  
+✅ 1 year of customer-facing technical support (ticketing, documentation, escalation)  
 
 ---
 
