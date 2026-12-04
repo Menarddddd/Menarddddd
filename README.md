@@ -82,21 +82,6 @@ Solved hands-on incident response scenarios including:
 
 ---
 
-### CoreHub API
-**Repository:** [github.com/menarddddd/CoreHub](https://github.com/menarddddd/CoreHub)
-
-Production backend system demonstrating secure authentication and access control implementation.
-
-- Dual-token JWT authentication with refresh rotation and Redis blacklisting
-- Role-based access control (Admin, Manager, Member)
-- Secure API design with proper authentication flows and security best practices
-- Docker containerization and deployment on Fly.io
-- Async database operations with PostgreSQL and SQLAlchemy
-
-**Tech:** FastAPI · PostgreSQL · Redis · Docker · JWT
-
----
-
 ## 💡 What I Bring
 
 ✅ Hands-on SIEM investigation experience with Splunk  
